@@ -1,10 +1,8 @@
 package com.akash.userservice.dto;
 
-import lombok.AllArgsConstructor;
 import lombok.NoArgsConstructor;
 
 @NoArgsConstructor
-@AllArgsConstructor
 public class UserResponseDto {
 	private String name;
 	private String email;
